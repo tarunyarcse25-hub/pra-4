@@ -1,0 +1,39 @@
+<1DOCTYPE html>
+<html>
+<head>
+<title><Student Information</title>
+</head>
+<boby bgcolor = "skyblue">
+<h2 align = "center" style = "color:blue;"> Student Information</h2>
+<table border = "1" algin  = "center" cellpadding = "8" cellspacing = "0" bgcolor = "white">
+<tr bgcolor = "white">
+<th>Roll No </th>
+<th> Name </th>
+<th> Class </th>
+<th> Age </th>
+<th> City </th>
+</tr>
+<tr>
+<td>101</td>
+<td>Srsuti</td>
+<td>CSE</td>
+<td>19</td>
+<td>Nagpur</td>
+</tr>
+<tr bgcolor = "Lightgray">
+<td>102</td>
+<td>Nishad</td>
+<td>BCA</td>
+<td>22</td>
+<td>Mumbai</td>
+</tr>
+<tr>
+<td>105</td>
+<td>Ayush</td>
+<td>Agr</td>
+<td>25</td>
+<td>Wardha</td>
+</tr>
+</table>
+</boby>
+</html>
